@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Anna/source/repos/Lab2/build/Lab2/Dynamic_Array_tests[1]_tests.cmake")
+  include("C:/Users/Anna/source/repos/Lab2/build/Lab2/Dynamic_Array_tests[1]_tests.cmake")
+else()
+  add_test(Dynamic_Array_tests_NOT_BUILT Dynamic_Array_tests_NOT_BUILT)
+endif()

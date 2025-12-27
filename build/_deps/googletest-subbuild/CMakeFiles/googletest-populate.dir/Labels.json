@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/96093f9a5702790265ec8ba6444d7029/googletest-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/5daf8c06aac3fad81c27cd39bdf31b88/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-subbuild/CMakeFiles/1a5ad5f36b6a6dcff8fc60d51cd8ead3/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

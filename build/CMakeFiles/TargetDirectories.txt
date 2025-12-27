@@ -1,0 +1,16 @@
+C:/Users/Anna/source/repos/Lab2/build/CMakeFiles/INSTALL.dir
+C:/Users/Anna/source/repos/Lab2/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Anna/source/repos/Lab2/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Anna/source/repos/Lab2/build/Lab2/CMakeFiles/Dynamic_Array_tests.dir
+C:/Users/Anna/source/repos/Lab2/build/Lab2/CMakeFiles/INSTALL.dir
+C:/Users/Anna/source/repos/Lab2/build/Lab2/CMakeFiles/ALL_BUILD.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/CMakeFiles/INSTALL.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googlemock/CMakeFiles/INSTALL.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googlemock/CMakeFiles/ALL_BUILD.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googletest/CMakeFiles/INSTALL.dir
+C:/Users/Anna/source/repos/Lab2/build/_deps/googletest-build/googletest/CMakeFiles/ALL_BUILD.dir
